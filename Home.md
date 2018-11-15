@@ -26,3 +26,11 @@ Using RAMSES could have following downsides:
 * it is easy to write a RAMSES application, but it takes effort to design it in a way that it has a low memory and data bandwidth footprint
 * has explicit, low-level API, as opposed to some existing engines, which have a convenient, high level API
 * doesn't come with an ecosystem (designer and authoring tools) - it is supposed to be integrated in existing tools and UI systems and only provide the distribution, NOT design yet another ecosystem.
+
+## Building RAMSES
+
+You can find instructions how to build RAMSES in the README.md file.
+
+## Learning how to use RAMSES
+
+We believe the best way to learn is by example. You can take a look at the bunch of examples included with the RAMSES SDK, which demonstrate individual features of RAMSES. You can find instructions how to run them [here](https://github.com/GENIVI/ramses/wiki/Running-the-examples). The RAMSES API is also well documented - you can read it directly in the source code, or generate a Doxygen-based documentation. To do so, you have to install Doxygen, run CMake (make sure CMake found the doxygen executable), and build the INSTALL target of RAMSES, which will also build the documentation.
