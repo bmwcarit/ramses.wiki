@@ -35,7 +35,7 @@ Using RAMSES could have following downsides:
 
 ## Building RAMSES
 
-You can find instructions how to build RAMSES in the README.md file.
+You can find instructions how to build RAMSES in the [README.md](https://github.com/GENIVI/ramses/blob/master/README.md) file.
 
 ## Learning how to use RAMSES
 
