@@ -3,6 +3,7 @@
 * [Costs](https://github.com/GENIVI/ramses/wiki#costs)
 * [Building RAMSES](https://github.com/GENIVI/ramses/wiki#building-ramses)
 * [Learning how to use RAMSES](https://github.com/GENIVI/ramses/wiki#learning-how-to-use-ramses)
+* [Deployment examples](https://github.com/GENIVI/ramses/wiki#deployment-examples)
 
 ## Overview
 
@@ -40,3 +41,7 @@ You can find instructions how to build RAMSES in the [README.md](https://github.
 ## Learning how to use RAMSES
 
 We believe the best way to learn is by example. You can take a look at the bunch of examples included with the RAMSES SDK, which demonstrate individual features of RAMSES. You can find instructions how to run them [here](https://github.com/GENIVI/ramses/wiki/Running-the-examples). The RAMSES API is also well documented - you can read it directly in the source code, or generate a Doxygen-based documentation. To do so, you have to install Doxygen, run CMake (make sure CMake found the doxygen executable), and build the INSTALL target of RAMSES, which will also build the documentation.
+
+## Deployment examples
+
+RAMSES implements a "provider-consumer" architecture with multiple providers and multiple consumers which can be mixed and matched. The RAMSES daemon connects all content providers (RAMSES clients) and all content consumers (RAMSES renderers) in the same network. Every client can provide any number of scenes, each scene having a global unique scene ID. Each renderer is notified of all available scenes on the network, and can subscribe and show a selected set of scenes. It is possible to combine a client and a renderer into once process, which allows more efficient data transfer for graphical content which is only shown locally and never distributed over network. For more details and concrete explanation, check the presentations available on the [Genivi Confluence pages](https://at.projects.genivi.org/wiki/display/DIRO/RAMSES)
