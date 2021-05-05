@@ -45,7 +45,7 @@ You can find instructions how to build RAMSES in the [README.md](https://github.
 
 ## Learning how to use RAMSES
 
-We believe the best way to learn is by example. You can take a look at the bunch of examples included with the RAMSES SDK, which demonstrate individual features of RAMSES. You can find instructions how to run them [here](https://github.com/GENIVI/ramses/wiki/Running-the-examples). The RAMSES API is also well documented - you can read it directly in the source code, or generate a Doxygen-based documentation. To do so, you have to install Doxygen, run CMake (make sure CMake found the doxygen executable), and build the INSTALL target of RAMSES, which will also build the documentation.
+We believe the best way to learn is by example. You can take a look at the bunch of examples included with the RAMSES SDK, which demonstrate individual features of RAMSES. You can find instructions how to run them [here](https://github.com/GENIVI/ramses/wiki/Running-the-examples). For a complete reference on the RAMSES API, have a look at the [Doxygen pages](https://genivi.github.io/ramses/).
 
 ## Deployment examples
 
