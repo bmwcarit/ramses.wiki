@@ -32,12 +32,15 @@ Nowadays embedded targets have become more powerful and easy to use, but there a
 
 Possible to store assets and scenes in files for optimized start-up and loading. Also supports caching on the receiving side, so that data (textures, geometry, shaders etc.) can be sent once (e.g. during an initialization phase) and then permanently stored on the receiving side until explicitly deleted.
 
+* Editor with GUI and headless mode
+
+Comes with an editor which allows composition, version management and import from other tools. Find it [here](https://github.com/GENIVI/ramses-composer)!
+
 ## Costs
 
 Using RAMSES could have following downsides:
 * it is easy to write a RAMSES application, but it takes effort to design it in a way that it has a low memory and data bandwidth footprint
 * has explicit, low-level API, as opposed to some existing engines, which have a convenient, high level API
-* doesn't come with an ecosystem (designer and authoring tools) - it is supposed to be integrated in existing tools and UI systems and only provide the distribution, NOT design yet another ecosystem.
 
 ## Building RAMSES
 
